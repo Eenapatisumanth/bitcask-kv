@@ -28,7 +28,7 @@ Record format: `crc32 (4) | timestamp (8) | keyLen (4) | valLen (4) | key | valu
 
 ```bash
 git clone https://github.com/Eenapatisumanth/bitcask-kv.git
-cd bitcask-kv/bitcask-kv
+cd bitcask-kv
 
 make build
 ./kv set language go
