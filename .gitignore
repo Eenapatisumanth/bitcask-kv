@@ -1,0 +1,6 @@
+/kv
+*.data
+*.hint
+*.test
+*.out
+.DS_Store
